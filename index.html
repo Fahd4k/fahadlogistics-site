@@ -17,6 +17,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"شركة فهد ضاوي عيد الحربي للنقليات","alternateName":"Fahd Logistics","url":"https://fahadlogistics.pp.ua/","logo":"https://fahadlogistics.pp.ua/img/logo.png","image":"https://fahadlogistics.pp.ua/img/crane-truck.jpg","telephone":"+966558301397","address":{"@type":"PostalAddress","addressLocality":"البتراء","addressRegion":"القصيم","addressCountry":"SA"},"openingHours":"Mo-Su 00:00-24:00","areaServed":"SA","hasMap":"https://maps.app.goo.gl/f13WR9YmsxD1d3XX8"}
 </script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ما المناطق التي تخدمونها؟","acceptedAnswer":{"@type":"Answer","text":"مقرنا البتراء بالقصيم، وننقل داخل المدينة وبين مدن المملكة حسب نوع الحمولة والمعدة المطلوبة."}},{"@type":"Question","name":"كيف أحصل على السعر؟","acceptedAnswer":{"@type":"Answer","text":"أرسل نوع الحمولة ووزنها ومن أين وإلى أين والموعد، ونرد بالمعدة المناسبة والسعر قبل بدء العمل."}},{"@type":"Question","name":"هل تعملون في الليل والعطلات؟","acceptedAnswer":{"@type":"Answer","text":"نعم، متاحون 24 ساعة طوال أيام الأسبوع."}}]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -152,6 +155,16 @@ footer a{color:#fff}
 .fab{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));inset-inline-start:18px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 12px 28px -10px rgba(0,0,0,.5);transition:transform .2s}
 .fab:hover{transform:scale(1.06)}
 .fab svg{width:30px;height:30px;fill:#fff}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:inline-end;color:var(--acc);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--mute);margin-top:10px;max-width:46em}
+.mbar{display:none}
+@media(max-width:760px){.fab{display:none}body{padding-bottom:72px}
+.mbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:30;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.mbar a{flex:1;min-height:50px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -159,7 +172,7 @@ footer a{color:#fff}
 
 <header>
   <div class="wrap">
-    <a class="brand" href="#top" data-ta="home" aria-label="الصفحة الرئيسية"><img src="img/logo.png" alt="" width="106" height="42"></a>
+    <a class="brand" href="#top" data-ta="home" aria-label="الصفحة الرئيسية"><img src="img/logo.png" alt="شعار فهد لوجستيك" width="106" height="42"></a>
     <nav data-ta="nav" aria-label="أقسام الموقع">
       <a href="#services" data-t="n1">الخدمات</a><a href="#how" data-t="n2">طريقة العمل</a><a href="#why" data-t="n3">لماذا نحن</a><a href="#quote" data-t="n4">تواصل معنا</a>
     </nav>
@@ -171,13 +184,13 @@ footer a{color:#fff}
 </header>
 
 <section class="hero band" id="top">
-  <img src="img/crane-truck.jpg" alt="" width="1142" height="759" fetchpriority="high">
+  <img src="img/crane-truck.jpg" alt="كرين مركّب على شاحنة لشركة فهد ضاوي عيد الحربي للنقليات" width="1142" height="759" fetchpriority="high">
   <div class="wrap">
     <h1 data-t="h1">حلول متكاملة للنقل الثقيل وتأجير المعدات</h1>
     <p class="lead" data-t="lead">تقدم شركة فهد ضاوي عيد الحربي للنقليات منظومة متكاملة من خدمات النقل والرفع، تشمل السطحات والكرينات واللوبدات وبلكر الأسمنت وتوانك نقل المواد، لتلبية احتياجات المشاريع والمنشآت داخل المدينة وبين مدن المملكة، بكفاءة تشغيلية عالية والتزام تام بمعايير السلامة والجودة.</p>
     <div class="acts">
       <a class="btn b-acc" href="#quote" data-t="cta1">اطلب عرض سعر</a>
-      <a class="btn b-ghost js-wa" href="https://wa.me/966558301397" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg><span data-t="cta2">واتساب</span></a>
+      <a class="btn b-ghost js-wa" href="https://wa.me/966558301397?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg><span data-t="cta2">واتساب</span></a>
     </div>
     <div class="facts">
       <div><b data-t="f1">متاحون 24 ساعة</b><span data-t="f1s">طوال أيام الأسبوع</span></div>
@@ -194,18 +207,18 @@ footer a{color:#fff}
       <p class="intro" data-t="si">نختار لك المعدة حسب نوع الحمولة ووزنها والمسافة، ونحمّل ونثبّت بأمان قبل الانطلاق.</p>
     </div>
     <div class="svc">
-      <article><figure><img src="img/flatbed-cabin.jpg" alt="" loading="lazy"></figure><div class="tx"><h3 data-t="s3">السطحات</h3><p data-t="s3d">نقل البركسات والحديد والمواسير ومواد البناء والبضائع الكبيرة.</p><a class="more" href="#quote" data-svc="0" data-t="ask">اطلب السعر ←</a></div></article>
-      <article><figure><img src="img/crane-cabin.jpg" alt="" loading="lazy"></figure><div class="tx"><h3 data-t="s1">تأجير الكرين</h3><p data-t="s1d">رفع وتحميل وتنزيل في الموقع: بركسات، معدات، مولدات ومواد بناء.</p><a class="more" href="#quote" data-svc="1" data-t="ask">اطلب السعر ←</a></div></article>
-      <article><figure><img src="img/lowbed.jpg" alt="" loading="lazy"><figcaption class="cap" data-t="illus">صورة توضيحية</figcaption></figure><div class="tx"><h3 data-t="s2">تأجير اللوبد</h3><p data-t="s2d">مقطورات منخفضة لنقل الحفارات والشيولات والبلدوزرات بين المواقع والمدن.</p><a class="more" href="#quote" data-svc="2" data-t="ask">اطلب السعر ←</a></div></article>
-      <article><figure><img src="img/cement-tanker.jpg" alt="" loading="lazy"></figure><div class="tx"><h3 data-t="s4">بلكر أسمنت</h3><p data-t="s4d">نقل الأسمنت السائب والمواد البودرية إلى محطات الخرسانة والمصانع.</p><a class="more" href="#quote" data-svc="3" data-t="ask">اطلب السعر ←</a></div></article>
-      <article><figure><img src="img/tanker.jpg" alt="" loading="lazy"></figure><div class="tx"><h3 data-t="s5">توانك نقل المواد</h3><p data-t="s5d">توانك لنقل المواد بين المصانع والمواقع داخل المدينة وخارجها.</p><a class="more" href="#quote" data-svc="4" data-t="ask">اطلب السعر ←</a></div></article>
-      <article><figure><img src="img/fleet.jpg" alt="" loading="lazy"></figure><div class="tx"><h3 data-t="s6">نقل البضائع الثقيلة</h3><p data-t="s6d">شحنات المصانع والمشاريع بين مدن المملكة، مع تثبيت الحمولة قبل التحرك.</p><a class="more" href="#quote" data-svc="5" data-t="ask">اطلب السعر ←</a></div></article>
+      <article><figure><img src="img/flatbed-cabin.jpg" alt="سطحة تحمل بركسًا في القصيم" loading="lazy"></figure><div class="tx"><h3 data-t="s3">السطحات</h3><p data-t="s3d">نقل البركسات والحديد والمواسير ومواد البناء والبضائع الكبيرة.</p><a class="more" href="#quote" data-svc="0" data-t="ask">اطلب السعر ←</a></div></article>
+      <article><figure><img src="img/crane-cabin.jpg" alt="تأجير كرين لرفع البركسات والمعدات" loading="lazy"></figure><div class="tx"><h3 data-t="s1">تأجير الكرين</h3><p data-t="s1d">رفع وتحميل وتنزيل في الموقع: بركسات، معدات، مولدات ومواد بناء.</p><a class="more" href="#quote" data-svc="1" data-t="ask">اطلب السعر ←</a></div></article>
+      <article><figure><img src="img/lowbed.jpg" alt="لوبد لنقل الحفارات والمعدات الثقيلة" loading="lazy"><figcaption class="cap" data-t="illus">صورة توضيحية</figcaption></figure><div class="tx"><h3 data-t="s2">تأجير اللوبد</h3><p data-t="s2d">مقطورات منخفضة لنقل الحفارات والشيولات والبلدوزرات بين المواقع والمدن.</p><a class="more" href="#quote" data-svc="2" data-t="ask">اطلب السعر ←</a></div></article>
+      <article><figure><img src="img/cement-tanker.jpg" alt="بلكر أسمنت لنقل الأسمنت السائب" loading="lazy"></figure><div class="tx"><h3 data-t="s4">بلكر أسمنت</h3><p data-t="s4d">نقل الأسمنت السائب والمواد البودرية إلى محطات الخرسانة والمصانع.</p><a class="more" href="#quote" data-svc="3" data-t="ask">اطلب السعر ←</a></div></article>
+      <article><figure><img src="img/tanker.jpg" alt="توانك نقل المواد" loading="lazy"></figure><div class="tx"><h3 data-t="s5">توانك نقل المواد</h3><p data-t="s5d">توانك لنقل المواد بين المصانع والمواقع داخل المدينة وخارجها.</p><a class="more" href="#quote" data-svc="4" data-t="ask">اطلب السعر ←</a></div></article>
+      <article><figure><img src="img/fleet.jpg" alt="أسطول شركة فهد ضاوي عيد الحربي للنقليات" loading="lazy"></figure><div class="tx"><h3 data-t="s6">نقل البضائع الثقيلة</h3><p data-t="s6d">شحنات المصانع والمشاريع بين مدن المملكة، مع تثبيت الحمولة قبل التحرك.</p><a class="more" href="#quote" data-svc="5" data-t="ask">اطلب السعر ←</a></div></article>
     </div>
   </div>
 </section>
 
 <section class="wide band">
-  <img src="img/flatbed-cabin.jpg" alt="" loading="lazy">
+  <img src="img/fleet.jpg" alt="سطحة تحمل بركسًا في القصيم" loading="lazy">
   <div class="wrap">
     <p class="kick" data-t="wk">من القصيم إلى كل المملكة</p>
     <h2 data-t="wh">جاهزون لمشروعك ليلًا ونهارًا</h2>
@@ -226,6 +239,20 @@ footer a{color:#fff}
       <div><h3 data-t="w1">كل المعدات من جهة واحدة</h3><p data-t="w1d">كرين ولوبد وسطحات وبلكر وتوانك، فلا تحتاج أكثر من مقاول لنفس المشروع.</p></div>
       <div><h3 data-t="w2">سلامة الحمولة أولًا</h3><p data-t="w2d">تثبيت محكم للبضاعة حفاظًا على حمولتك وعلى مستخدمي الطريق.</p></div>
       <div><h3 data-t="w3">تواصل مباشر</h3><p data-t="w3d">تتكلم مع صاحب القرار مباشرة، وتعرف السعر قبل بدء العمل.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band faq" id="faq">
+  <div class="wrap">
+    <p class="kick" data-t="fk">أسئلة شائعة</p>
+    <h2 data-t="fh">قبل ما تطلب</h2>
+    <div style="margin-top:28px">
+      <details><summary data-t="q1">ما المناطق التي تخدمونها؟</summary><p data-t="a1">مقرنا البتراء بالقصيم، وننقل داخل المدينة وبين مدن المملكة حسب نوع الحمولة والمعدة المطلوبة.</p></details>
+      <details><summary data-t="q2">كيف أحصل على السعر؟</summary><p data-t="a2">أرسل نوع الحمولة ووزنها ومن أين وإلى أين والموعد، من نموذج طلب عرض السعر أو واتساب، ونرد عليك بالمعدة المناسبة والسعر قبل بدء العمل.</p></details>
+      <details><summary data-t="q3">هل التأجير باليوم أم بالمشوار؟</summary><p data-t="a3">حسب نوع العمل: الكرين واللوبد يمكن تأجيرهما بالمشوار أو لمدة محددة. اذكر المدة المطلوبة في طلبك ونحدد لك الأنسب.</p></details>
+      <details><summary data-t="q4">هل تعملون في الليل والعطلات؟</summary><p data-t="a4">نعم، متاحون 24 ساعة طوال أيام الأسبوع للاتصال وطلبات النقل والتأجير.</p></details>
+      <details><summary data-t="q5">ماذا تحتاجون لاختيار المعدة المناسبة؟</summary><p data-t="a5">نوع الحمولة ووزنها وأبعادها وموقع التحميل والتنزيل، وصورة للحمولة إن أمكن، حتى نختار الكرين أو اللوبد أو السطحة المناسبة بأمان.</p></details>
     </div>
   </div>
 </section>
@@ -268,14 +295,15 @@ footer a{color:#fff}
 
 <footer class="band">
   <div class="wrap">
-    <div><img src="img/logo.png" alt="" width="112" height="44"><p data-t="fn" style="color:#fff;font-weight:600">شركة فهد ضاوي عيد الحربي للنقليات</p><p data-t="fd">نقل ثقيل وتأجير سطحات وكرين ولوبد وبلكر أسمنت وتوانك نقل المواد.</p></div>
-    <div><b data-t="fc">تواصل</b><a href="tel:+966558301397" dir="ltr">0558301397</a><br><a class="js-wa" href="https://wa.me/966558301397" target="_blank" rel="noopener" data-t="cta2">واتساب</a></div>
+    <div><img src="img/logo.png" alt="شعار فهد لوجستيك" width="112" height="44"><p data-t="fn" style="color:#fff;font-weight:600">شركة فهد ضاوي عيد الحربي للنقليات</p><p data-t="fd">نقل ثقيل وتأجير سطحات وكرين ولوبد وبلكر أسمنت وتوانك نقل المواد.</p></div>
+    <div><b data-t="fc">تواصل</b><a href="tel:+966558301397" dir="ltr">0558301397</a><br><a class="js-wa" href="https://wa.me/966558301397?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1" target="_blank" rel="noopener" data-t="cta2">واتساب</a></div>
     <div><b data-t="c2">المقر</b><span data-t="c2v">البتراء، القصيم</span><br><a href="https://maps.app.goo.gl/f13WR9YmsxD1d3XX8" target="_blank" rel="noopener" data-t="c4">موقعنا على الخريطة</a></div>
     <p class="copy" data-t="cp">© 2026 شركة فهد ضاوي عيد الحربي للنقليات. جميع الحقوق محفوظة.</p>
   </div>
 </footer>
 
-<a class="fab js-wa" href="https://wa.me/966558301397" target="_blank" rel="noopener" data-ta="wa" aria-label="تواصل عبر واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
+<div class="mbar"><a class="btn b-acc" href="tel:+966558301397" data-t="call">اتصل بنا</a><a class="btn b-wa js-wa" href="https://wa.me/966558301397?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1" target="_blank" rel="noopener" data-t="cta2">واتساب</a></div>
+<a class="fab js-wa" href="https://wa.me/966558301397?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20%D8%B3%D8%B9%D8%B1" target="_blank" rel="noopener" data-ta="wa" aria-label="تواصل عبر واتساب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
 
 <script>
 {
@@ -295,6 +323,7 @@ ask:'Get a price →',oth:'Other',
 wk:'From Al-Qassim to the whole Kingdom',wh:'Ready for your project, day and night',wp:'Send us your load and location, and we reply with the right equipment and a price.',
 hk:'How we work',hh:'Four clear steps',st1:'Send the details',st1d:'Load type and weight, from where to where, and the date.',st2:'We pick the equipment',st2d:'We choose the crane, lowbed or flatbed and send you the price.',st3:'Load and secure',st3d:'We load your cargo and secure it firmly before moving.',st4:'Delivery',st4d:'We deliver to your site and stay in touch all the way.',
 w1:'All equipment, one company',w1d:'Cranes, lowbeds, flatbeds and tankers, so one project needs one contractor.',w2:'Load safety first',w2d:'Firm securing protects your cargo and everyone on the road.',w3:'Direct contact',w3d:'You speak with the decision maker and know the price before work starts.',
+fk:'FAQ',fh:'Before you book',q1:'Which areas do you serve?',a1:'We are based in Al Bitra, Al-Qassim, and move loads locally and between cities across Saudi Arabia depending on the load and equipment.',q2:'How do I get a price?',a2:'Send the load type, weight, from where to where, and the date, through the quote form or WhatsApp. We reply with the right equipment and price before work starts.',q3:'Is rental by day or by trip?',a3:'It depends on the job: cranes and lowbeds can be hired per trip or for a set period. Mention the duration you need and we will advise.',q4:'Do you work nights and weekends?',a4:'Yes, we are available 24 hours, every day of the week.',q5:'What do you need to choose the right equipment?',a5:'Load type, weight, dimensions, pickup and drop-off locations, and a photo if possible, so we can pick the right crane, lowbed or flatbed safely.',
 qk:'Contact us',qh:'Request a quote',qi:'Fill in the details and your request reaches us ready on WhatsApp.',
 c1:'Phone and WhatsApp',c2:'Location',c2v:'Al Bitra, Al-Qassim',c3:'Working hours',c3v:'Open 24 hours',c4:'Find us on the map',c4v:'Open in Google Maps',
 l1:'Service needed',l2:'From',l3:'To',l4:'Date',l5:'Approximate weight',l6:'Load description',l7:'Name',l8:'Phone number',l9:'Rental duration',l10:'Load dimensions',send:'Send request on WhatsApp',
